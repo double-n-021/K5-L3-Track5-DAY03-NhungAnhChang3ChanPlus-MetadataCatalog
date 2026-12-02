@@ -542,7 +542,29 @@ const PREFILL={
   'hd.ben.mk.v':'Đánh giá hiệu quả tăng trưởng theo kênh (ung_dung, doi_tac, doanh_nghiep) và phân bổ ngân sách tuần',
   'hd.ben.mk.n':'mkt',
   'hd.ben.pt.v':'Tạo bảng doanh_thu_theo_kenh, làm mới dashboard_doanh_thu sáng thứ Hai và phân tích biến động tuần',
-  'hd.ben.pt.n':'tnpt'
+  'hd.ben.pt.n':'tnpt',
+  /* Vị trí 4 · Nghiệp vụ 2: catalog (mục 3) và lineage vẽ tay (mục 4) */
+  'cat.su_kien_ung_dung.mt':'Nhật ký sự kiện của ứng dụng đặt xe, mỗi sự kiện một dòng (đặt, nhận, đón, kết thúc, hủy) kèm chuyen_id và thời điểm luc',
+  'cat.su_kien_ung_dung.ow':'tud','cat.su_kien_ung_dung.st':'stcd','cat.su_kien_ung_dung.cu':'de','cat.su_kien_ung_dung.pd':'Không','cat.su_kien_ung_dung.cde':'loai, luc',
+  'cat.chuyen_di.mt':'Bảng chuyến đi do ứng dụng ghi từ sự kiện, mỗi chuyến một dòng: hành khách, tài xế, kênh, đối tác, trạng thái, giờ đặt, giờ kết thúc, giá cước (đồng)',
+  'cat.chuyen_di.ow':'tkvh','cat.chuyen_di.st':'stcd','cat.chuyen_di.cu':'de','cat.chuyen_di.pd':'Có','cat.chuyen_di.cde':'trang_thai, ket_thuc_luc, kenh, gia_cuoc_vnd',
+  'cat.thanh_toan.mt':'Giao dịch thanh toán của từng chuyến từ hệ thống thanh toán: số tiền, đơn vị, trạng thái, giờ thanh toán, giờ hoàn tiền',
+  'cat.thanh_toan.ow':'tktc','cat.thanh_toan.st':'stdt','cat.thanh_toan.cu':'de','cat.thanh_toan.pd':'Không','cat.thanh_toan.cde':'so_tien, don_vi, trang_thai',
+  'cat.stg_chuyen_di.mt':'Các chuyến có trang_thai = hoan_thanh lấy từ chuyen_di, bỏ cột hành khách; chạy mỗi đêm',
+  'cat.stg_chuyen_di.ow':'tkvh','cat.stg_chuyen_di.st':'stcd','cat.stg_chuyen_di.cu':'de','cat.stg_chuyen_di.pd':'Có','cat.stg_chuyen_di.cde':'ket_thuc_luc, kenh, gia_cuoc_vnd',
+  'cat.stg_thanh_toan.mt':'Các thanh toán có trang_thai = thanh_cong lấy từ thanh_toan, giữ nguyên so_tien và don_vi; chạy mỗi đêm',
+  'cat.stg_thanh_toan.ow':'tktc','cat.stg_thanh_toan.st':'stdt','cat.stg_thanh_toan.cu':'de','cat.stg_thanh_toan.pd':'Không','cat.stg_thanh_toan.cde':'so_tien, don_vi',
+  'cat.doanh_thu_theo_kenh.mt':'Doanh thu mỗi ngày mỗi kênh: số chuyến đã kết thúc và tổng so_tien thanh toán thành công, ngày tính theo ket_thuc_luc',
+  'cat.doanh_thu_theo_kenh.ow':'tktc','cat.doanh_thu_theo_kenh.st':'stdt','cat.doanh_thu_theo_kenh.cu':'de','cat.doanh_thu_theo_kenh.pd':'Không','cat.doanh_thu_theo_kenh.cde':'doanh_thu_vnd, so_chuyen, ngay, kenh',
+  'cat.dashboard_doanh_thu.mt':'Doanh thu và số chuyến theo tuần (bắt đầu thứ Hai) cho từng kênh, kèm % thay đổi so với tuần trước; làm mới mỗi sáng thứ Hai',
+  'cat.dashboard_doanh_thu.ow':'tnpt','cat.dashboard_doanh_thu.st':'stdt','cat.dashboard_doanh_thu.cu':'de','cat.dashboard_doanh_thu.pd':'Không','cat.dashboard_doanh_thu.cde':'doanh_thu_vnd, thay_doi_pct',
+  'cat.phan_bo_ngan_sach.mt':'Tỷ lệ ngân sách quảng cáo tuần tới của từng kênh, tỷ lệ thuận với doanh thu tuần gần nhất trên dashboard',
+  'cat.phan_bo_ngan_sach.ow':'mkt','cat.phan_bo_ngan_sach.st':'stdt','cat.phan_bo_ngan_sach.cu':'de','cat.phan_bo_ngan_sach.pd':'Không','cat.phan_bo_ngan_sach.cde':'ty_le_ngan_sach_pct',
+  'lin.e1':true,'lin.e2':true,'lin.e3':true,'lin.e4':true,'lin.e5':true,'lin.e6':true,'lin.e7':true,
+  'lin.chg.chuyen_di':true,'lin.chg.stg_chuyen_di':true,'lin.chg.stg_thanh_toan':true,'lin.chg.doanh_thu_theo_kenh':true,'lin.chg.dashboard_doanh_thu':true,'lin.chg.phan_bo_ngan_sach':true,
+  'lin.bd':'chuyen_di: ứng dụng gộp sự kiện thành chuyến, gán trang_thai và ket_thuc_luc (ngoài SQL). stg_chuyen_di: lọc hoan_thanh. stg_thanh_toan: lọc thanh_cong, giữ nguyên so_tien và don_vi, không quy đổi. doanh_thu_theo_kenh: LEFT JOIN chuyến với thanh toán theo chuyen_id, cộng so_tien theo ngày ket_thuc_luc và kênh. dashboard_doanh_thu: cộng theo tuần, tính % so tuần trước. phan_bo_ngan_sach: chia doanh thu tuần gần nhất theo tỷ lệ kênh.',
+  'lin.auto':true,
+  'lin.bao.tktc':true,'lin.bao.tnpt':true,'lin.bao.mkt':true,'lin.bao.stdt':true,'lin.bao.de':true
 };
 if(!S._cleared){Object.entries(PREFILL).forEach(([k,v])=>{if(S[k]==null||S[k]==='')S[k]=v;});}
 if(!S.ngay){const d=new Date();S.ngay=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
