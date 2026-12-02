@@ -488,7 +488,7 @@ const PREFILL={
   nhom:'NhungAnhChang3ChanPlus',
   ngay:'2026-12-02',
   'pc.nv':'@double-n-021, @Hung-341',
-  'pc.kt':'@Jay-Gabriel, @thbao4545',
+  'pc.kt':'@thbao4545, @Jay-Gabriel',
   'kt.1':'Có 2 kênh có một tuần giảm khoảng 18%: doanh_nghiep giảm -18,4% ở tuần 2026-11-16 (30.393.000 -> 24.801.000 đồng) và doi_tac giảm -18,9% ở tuần 2026-11-23 (42.556.000 -> 34.519.025 đồng).',
   'kt.2':'Theo scripts/lineage.py --tac-dong thanh_toan, 4 bảng phía sau bị ảnh hưởng: stg_thanh_toan, doanh_thu_theo_kenh, dashboard_doanh_thu, phan_bo_ngan_sach.',
   'kt.4':'Trên kỳ 2/11–29/11/2026: Định nghĩa A (Vận hành, chuyen_di) = 5.083; Định nghĩa B (Tài chính, thanh_toan trừ hoàn tiền 7 ngày) = 4.894; Định nghĩa C (Marketing, su_kien_ung_dung không hủy trong 2 phút) = 5.247.',
@@ -569,7 +569,14 @@ const PREFILL={
   'lin.chg.chuyen_di':true,'lin.chg.stg_chuyen_di':true,'lin.chg.stg_thanh_toan':true,'lin.chg.doanh_thu_theo_kenh':true,'lin.chg.dashboard_doanh_thu':true,'lin.chg.phan_bo_ngan_sach':true,
   'lin.bd':'chuyen_di: ứng dụng gộp sự kiện thành chuyến, gán trang_thai và ket_thuc_luc (ngoài SQL). stg_chuyen_di: lọc hoan_thanh. stg_thanh_toan: lọc thanh_cong, giữ nguyên so_tien và don_vi, không quy đổi. doanh_thu_theo_kenh: LEFT JOIN chuyến với thanh toán theo chuyen_id, cộng so_tien theo ngày ket_thuc_luc và kênh. dashboard_doanh_thu: cộng theo tuần, tính % so tuần trước. phan_bo_ngan_sach: chia doanh thu tuần gần nhất theo tỷ lệ kênh.',
   'lin.auto':true,
-  'lin.bao.tktc':true,'lin.bao.tnpt':true,'lin.bao.mkt':true,'lin.bao.stdt':true,'lin.bao.de':true
+  'lin.bao.tktc':true,'lin.bao.tnpt':true,'lin.bao.mkt':true,'lin.bao.stdt':true,'lin.bao.de':true,
+  /* Mục 5 · Golden record tài xế (trước Ngày 4) */
+  'gr.owner':'tqltx','gr.steward':'sttx',
+  'gr.ten.p1':'hs','gr.ten.p2':'app','gr.ten.rule':'Ưu tiên bản đã đối chiếu CCCD/GPLX có dấu tiếng Việt chuẩn từ tai_xe_ho_so; chỉ cập nhật khi tài xế nộp giấy tờ mới để Steward duyệt.',
+  'gr.sdt.p1':'tt','gr.sdt.p2':'app','gr.sdt.rule':'Ưu tiên nguồn gắn xác thực giao dịch gần nhất (tai_xe_thanh_toan); khi lệch gửi OTP xác thực trong 24 giờ rồi đồng bộ 3 hệ thống.',
+  'gr.bien.p1':'hs','gr.bien.p2':'app','gr.bien.rule':'Lấy theo giấy đăng ký xe đã xác minh tại tai_xe_ho_so; nếu ứng dụng khai khác thì treo cờ chờ duyệt ảnh đăng ký xe <= 48 giờ.',
+  'gr.tk.p1':'tt','gr.tk.p2':'hs','gr.tk.rule':'Cấm gộp tự động; nếu lệch tên chủ tài khoản trên tai_xe_ho_so thì tạm giữ chi trả cho tới khi Steward xác thực 2 bước và Trưởng khối Tài chính duyệt.',
+  'gr.trung':'Quét 5 mã đuôi -B (TX0007-B, TX0031-B, TX0058-B, TX0084-B, TX0102-B) theo ho_ten chuẩn hóa + sdt/bien_so; giữ mã gốc không -B, chuyển mã -B sang merged_inactive, ánh xạ lịch sử qua bảng cầu nối; Steward lập hồ sơ và Trưởng nhóm Quản lý tài xế duyệt.'
 };
 if(!S._cleared){Object.entries(PREFILL).forEach(([k,v])=>{if(S[k]==null||S[k]==='')S[k]=v;});}
 if(!S.ngay){const d=new Date();S.ngay=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}

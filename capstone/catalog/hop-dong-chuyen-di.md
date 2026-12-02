@@ -43,5 +43,5 @@
 | --- | --- | --- |
 | Khối Tài chính | Đối soát chuyến hoàn thành với bảng thanh_toan, tính doanh thu theo kênh và lập báo cáo tài chính | Trưởng khối Tài chính |
 | Khối Vận hành | Theo dõi sản lượng chuyến hoàn thành, tỷ lệ hủy chuyến và điều phối năng lực tài xế | Steward dữ liệu chuyến đi |
-| Marketing | Đánh giá hiệu quả tăng trưởng theo kênh (ung_dung, doi_tac, doanh_nghiep) và phân bổ ngân sách tuần | Trưởng khối Marketing |
+| Marketing | Đánh giá hiệu quả tăng trưởng theo kênh (ung_dung, doi_tac, doanh_nghiep) và phân bổ ngân sách tuần | Trưởng Marketing |
 | Nhóm Phân tích kinh doanh | Tạo bảng doanh_thu_theo_kenh, làm mới dashboard_doanh_thu sáng thứ Hai và phân tích biến động tuần | Trưởng nhóm Phân tích kinh doanh |

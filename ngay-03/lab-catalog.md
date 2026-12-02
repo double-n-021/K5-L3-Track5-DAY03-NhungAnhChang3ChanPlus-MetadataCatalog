@@ -10,7 +10,7 @@
 | Mảng | Người làm |
 | --- | --- |
 | Nghiệp vụ: thuật ngữ, catalog, golden record | @double-n-021, @Hung-341 |
-| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | @Jay-Gabriel, @thbao4545 |
+| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | @thbao4545, @Jay-Gabriel |
 | Quan sát viên: giữ nhịp, kiểm soát 3 lỗi cấm, chấm phiếu | @AnK17-UIT |
 
 ## Câu hỏi kỹ thuật
