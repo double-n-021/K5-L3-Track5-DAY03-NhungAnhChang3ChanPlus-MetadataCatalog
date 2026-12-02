@@ -29,4 +29,4 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- Cạnh `su_kien_ung_dung --> chuyen_di` có trong sơ đồ vẽ tay (`capstone/catalog/lineage-doanh-thu-theo-kenh.md`) nhưng công cụ tự động không thấy: `scripts/lineage.py` chỉ phân tích các file `du-lieu/sql/0*.sql`, trong khi bảng `chuyen_di` do ứng dụng đặt xe ghi trực tiếp từ `su_kien_ung_dung` ngoài SQL. Vì bước chuyển đổi này có thể làm đổi số chuyến hoàn thành nên lineage nghiệp vụ cần giữ cạnh này bổ sung cho lineage kỹ thuật.

@@ -40,6 +40,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp:** Đảm nhận vai trò Quan sát viên & Điều phối (Vị trí 5): kiểm tra đối chiếu các Pull Request của thành viên (`PR #1`, `PR #2`, phần đã merge trên `main`) theo 3 lỗi cấm của `RUBRIC.md`, cập nhật bảng phân công 5 thành viên trong `TEAM.md` và `ngay-03/lab-catalog.md`, chấm Phiếu chấm quan sát viên (`90/100`, nêu rõ mục còn chờ gom từ Kỹ thuật 1 & PR #1), và hoàn thiện hai phiếu kiểm tra nhanh `ngay-03/ca-1-thuat-ngu.md`, `ngay-03/ca-3-du-lieu-chu.md`.
 - **Điều tôi học được:** Nắm vững vai trò kiểm soát chất lượng độc lập của quan sát viên: phân biệt rõ owner nghiệp vụ với custodian (IT/Data Engineering), cách đối chiếu giữa lineage vẽ tay và lineage tự động để không bỏ sót bước ngoài SQL, và tầm quan trọng của bằng chứng truy được kèm ngưỡng định lượng khi nghiệm thu bài nộp.
 
+### @Jay-Gabriel
+
+- **Phần tôi đã đóng góp:** Đảm nhận Vị trí 1 · Kỹ thuật (Pipeline & Lineage tự động): kiểm tra môi trường và chạy pipeline giả lập (`check_setup.py`, `scripts/chay_pipeline.py`), chạy phân tích tác động xuôi dòng từ `thanh_toan` (`scripts/lineage.py --tac-dong thanh_toan`) và trích xuất lineage tự động (`scripts/lineage.py --ghi`), đối chiếu và ghi nhận điểm khác biệt giữa lineage tự động và lineage vẽ tay trong `capstone/catalog/lineage-tu-dong.md`, hoàn thiện mục `Glossary & catalog` trong `capstone/van-hanh/charter-v0.md` và cập nhật bảng đánh giá `capstone/van-hanh/muc-truong-thanh.md`, đồng thời đảm nhận vai trò Dẫn ở Ca 2 (Citigroup) và Phản biện ở Ca 1, Ca 3.
+- **Điều tôi học được:** Hiểu rõ sự khác biệt giữa lineage kỹ thuật (trích xuất tự động từ SQL) và lineage nghiệp vụ (bao gồm cả các bước ngoài SQL như ứng dụng ghi trực tiếp vào bảng `chuyen_di`), cách kết hợp lineage với catalog có owner nghiệp vụ để truy vết tác động báo cáo trong Ca Citigroup, và cách đặt chỉ số đo độ phủ đi kèm biện pháp chống "làm đẹp" số liệu khi vận hành catalog.
+
 ### @ten-github
 
 - **Phần tôi đã đóng góp**
