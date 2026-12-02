@@ -489,6 +489,10 @@ if(S['t1.ten']==null)S['t1.ten']='Chuyến hoàn thành';
 if(S['t2.ten']==null)S['t2.ten']='Doanh thu theo kênh';
 if(S['lin.src']==null)S['lin.src']='thanh_toan';
 if(S['hd.pb']==null)S['hd.pb']='1.0';
+if(S['kt.3']==null)S['kt.3']=[
+  'Lỗi dữ liệu — doi_tac, tuần 23/11/2026: doanh thu hiển thị giảm 18,9% (42.556.000 → 34.519.025 đồng) dù số chuyến tăng 280 → 294. Trong thanh_toan.csv có 67 khoản của HK02 ghi don_vi = nghin_VND, tổng so_tien = 9.025 nghìn đồng. Ví dụ TT003786 ghi 102 nghìn đồng. SQL 03_doanh_thu_theo_kenh.sql nối theo chuyen_id nhưng SUM(t.so_tien) mà không quy đổi theo t.don_vi. Nhân 1.000 riêng cho các khoản nghin_VND thì doanh thu tuần đó là 43.535.000 đồng (+2,3%).',
+  'Dao động thật — doanh_nghiep, tuần 16/11/2026: doanh thu giảm 18,4% (30.393.000 → 24.801.000 đồng), cùng chiều với số chuyến giảm 205 → 172 (−16,1%). Các khoản thanh toán thành công của kênh này trong cả hai tuần đều ghi VND, không có lỗi trộn đơn vị như HK02.'
+].join('\n\n');
 const terms=()=>S.t3on?['t1','t2','t3']:['t1','t2'];
 
 /* ---------------- dựng giao diện ---------------- */
