@@ -32,7 +32,9 @@ Người phải được báo trước: Trưởng khối Tài chính (owner `tha
 
 ## Kết quả của mảng kỹ thuật
 
--
+- Lỗi dữ liệu (`doi_tac`, tuần `2026-11-23`): doanh thu hiển thị giảm −18,9% (`42.556.000 -> 34.519.025` đồng) dù số chuyến tăng `280 -> 294`. Nguyên nhân: 67 giao dịch của `HK02` trong `du-lieu/raw/thanh_toan.csv` ghi `don_vi = 'nghin_VND'` (tổng `9.025` nghìn đồng; ví dụ `TT003786 = 102 nghin_VND`), còn `du-lieu/sql/03_doanh_thu_theo_kenh.sql` cộng thẳng `SUM(t.so_tien)` mà không quy đổi đơn vị. Khi quy đổi đúng `× 1.000`, doanh thu tuần đó là `43.535.000` đồng (`+2,3%`).
+- Dao động thật (`doanh_nghiep`, tuần `2026-11-16`): doanh thu giảm −18,4% (`30.393.000 -> 24.801.000` đồng) cùng chiều với số chuyến giảm `205 -> 172` (−16,1%); 100% giao dịch đều ghi `don_vi = 'VND'`.
+- Hành động quản trị: tạm dừng áp tỷ lệ `phan_bo_ngan_sach` tuần tới (kênh `doi_tac` đang bị tính thiếu còn `21,4%`) và thông báo ngay tới `Trưởng khối Tài chính`, `Trưởng Marketing`, `Trưởng nhóm Phân tích kinh doanh`, `Steward dữ liệu doanh thu` và `Trưởng Data Engineering`.
 
 ## So với lineage tự động
 

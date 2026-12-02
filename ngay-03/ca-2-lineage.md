@@ -4,7 +4,7 @@
 > Đọc trước `docs/ho-so-ca/citigroup-lineage.md`.
 
 **Nhóm:** NhungAnhChang3ChanPlus
-**Vai trong ca này:** trưởng nhóm: (tự điền) · thư ký: (tự điền) · người trình bày: (tự điền) · người phản biện: (tự điền)
+**Vai trong ca này:** dẫn `@Jay-Gabriel` · ghi `@double-n-021` · trình bày `@AnK17-UIT` · phản biện `@Hung-341`, `@thbao4545`
 
 ## 1. Catalog khác lineage ở đâu?
 
@@ -34,8 +34,8 @@
 
 | # | Bước | Đổi con số? | Báo cho ai |
 | --- | --- | --- | --- |
-| 1 | Nhật ký sự kiện ứng dụng (su_kien_ung_dung) | Có thể (nếu đổi tên hoặc logic ghi nhận sự kiện đặt/hủy/kết thúc) | Trưởng nhóm Data Engineering, Steward dữ liệu chuyến đi |
-| 2 | Bảng dữ liệu chuyến đi (chuyen_di -> stg_chuyen_di) | Có (gộp sự kiện thành 1 dòng/chuyến, lọc trạng thái hoan_thanh) | Steward dữ liệu vận hành, Giám đốc Tài chính (CFO), Trưởng khối Vận hành |
-| 3 | Bảng thanh toán (thanh_toan -> stg_thanh_toan) | Có (ghi số tiền thu thật, hoàn tiền và đơn vị tiền tệ từ đối tác) | Trưởng nhóm Data Engineering, Steward dữ liệu tài chính, Giám đốc Tài chính (CFO) |
-| 4 | Bảng doanh thu theo kênh (doanh_thu_theo_kenh) | Có - điểm biến đổi trọng yếu (ghép chuyến đi với thanh toán, quy đổi đơn vị tiền, cộng gộp theo ngày và kênh) | Giám đốc Tài chính (CFO - Owner), Trưởng nhóm Phân tích kinh doanh (Steward), Trưởng Marketing, Trưởng nhóm Data Engineering |
-| 5 | Dashboard doanh thu (dashboard_doanh_thu -> phan_bo_ngan_sach) | Có (tính tỷ lệ thay đổi theo tuần và tỷ trọng phân bổ ngân sách Marketing) | Trưởng Marketing, Ban Điều hành, Giám đốc Tài chính (CFO) |
+| 1 | Nhật ký sự kiện ứng dụng (su_kien_ung_dung) | Có thể (nếu đổi tên hoặc logic ghi nhận sự kiện đặt/hủy/kết thúc) | Trưởng Data Engineering, Steward dữ liệu chuyến đi |
+| 2 | Bảng dữ liệu chuyến đi (chuyen_di -> stg_chuyen_di) | Có (gộp sự kiện thành 1 dòng/chuyến, lọc trạng thái hoan_thanh) | Steward dữ liệu chuyến đi, Trưởng khối Tài chính, Trưởng khối Vận hành |
+| 3 | Bảng thanh toán (thanh_toan -> stg_thanh_toan) | Có (ghi số tiền thu thật, hoàn tiền và đơn vị tiền tệ từ đối tác) | Trưởng Data Engineering, Steward dữ liệu doanh thu, Trưởng khối Tài chính |
+| 4 | Bảng doanh thu theo kênh (doanh_thu_theo_kenh) | Có - điểm biến đổi trọng yếu (ghép chuyến đi với thanh toán, quy đổi đơn vị tiền, cộng gộp theo ngày và kênh) | Trưởng khối Tài chính (Owner), Trưởng nhóm Phân tích kinh doanh, Steward dữ liệu doanh thu, Trưởng Marketing, Trưởng Data Engineering |
+| 5 | Dashboard doanh thu (dashboard_doanh_thu -> phan_bo_ngan_sach) | Có (tính tỷ lệ thay đổi theo tuần và tỷ trọng phân bổ ngân sách Marketing) | Trưởng Marketing, Ban Điều hành, Trưởng khối Tài chính |
